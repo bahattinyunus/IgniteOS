@@ -1,17 +1,44 @@
-# 🌐 _CORE: IgniteOS Felsefesi
+<div align="center">
 
-IgniteOS'in kalbine hoş geldiniz. Burası bir girişimin neden var olduğunu ve hangi değerler üzerine inşa edildiğini tanımlar.
-
-## 🎯 Vizyon
-Dünyanın en karmaşık girişim süreçlerini, herkes için erişilebilir ve uygulanabilir bir "işletim sistemi" standartına getirmek.
-
-## 🚀 Misyon
-Girişimcilerin operasyonel yükünü azaltarak, odaklarını sadece "değer yaratmaya" yönlendirmelerini sağlamak.
-
-## 💎 Temel Değerler
-- **Radikal Şeffaflık:** Her süreç açık ve ölçülebilir olmalıdır.
-- **Hız ve Adaptasyon:** MVP kültürü; mükemmel değil, çalışan ve öğrenen yapılar.
-- **Veri Odaklılık:** Kararlar içgüdülerle değil, metriklerle alınır.
+# ⚙️ Core Operations Unit (_CORE)
+### *Operational Infrastructure & Standard Operating Procedures*
 
 ---
-[⬅️ Geri Dön](../README.md)
+
+</div>
+
+## 🏗️ Genel Bakış (Overview)
+Core birimi, IgniteOS'un fiziksel ve dijital altyapısının kalbidir. Sistemin sürdürülebilirliği, güvenliği ve operasyonel verimliliği bu birimin yönergeleriyle sağlanır.
+
+---
+
+## 🛠️ Operasyonel Mimari
+
+### 1. SOP (Standard Operating Procedures)
+- **Yeni Personel Katılımı:** Ekibe yeni katılanlar için 48 saatlik entegrasyon protokolü.
+- **Kriz Yönetimi:** Sistem kesintileri veya güvenlik ihlallerinde uygulanacak acil durum planları.
+
+### 2. DX (Developer Experience) & Altyapı
+- **Bulut Standartları:** AWS/GCP/Azure üzerinde ölçeklenebilir altyapı kurulum kılavuzları.
+- **CI/CD Pipeline:** Kodun otomatik test edilmesi ve yayına alınması süreçleri.
+
+---
+
+## 📋 Görev Kontrol Listesi (Checklist)
+
+- [ ] Altyapı izleme sistemlerinin (Monitoring) kurulumu.
+- [ ] Haftalık yedekleme (Backup) rutinlerinin otomatize edilmesi.
+- [ ] Dokümantasyonun güncelliğinin denetlenmesi.
+
+---
+
+> [!TIP]
+> **Efficiency First:** Gereksiz her adım bir hatadır. Tüm süreçleri "yalın" (lean) tutun.
+
+---
+
+<div align="center">
+
+[⬅️ Ana Menüye Dön](../README.md)
+
+</div>

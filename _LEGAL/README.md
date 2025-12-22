@@ -1,19 +1,49 @@
-# ⚖️ _LEGAL: Hukuki Altyapı ve Uyumluluk
+<div align="center">
 
-Girişiminizin yasal zırhını oluşturun. Bu bölüm, temel hukuki süreçler için rehberlik sağlar.
+![Legal & Governance Banner](../_ASSETS/banners/igniteos_legal_banner_1766401004595.png)
 
-## 📜 Sözleşme Taslakları
-*   **Kurucu Ortaklık Sözleşmesi (Founders Agreement):** Rollerin ve hisselerin netleştirilmesi.
-*   **Gizlilik Sözleşmesi (NDA):** Fikrinizi korumak için standart taslaklar.
-*   **Hizmet Sözleşmeleri:** Çalışan ve freelancer yönetimi.
+# ⚖️ Legal & Governance Unit (_LEGAL)
+### *Protection, Ethics & Standard Compliance*
 
-## 🛡️ Uyumluluk (Compliance)
-*   **KVKK / GDPR:** Veri güvenliği protokolleri.
-*   **Fikri Mülkiyet (IP):** Marka ve patent süreçlerinin yönetimi.
+</div>
 
 ---
-> [!WARNING]
-> Buradaki belgeler genel bilgilendirme amaçlıdır. Önemli kararlar almadan önce bir hukuk danışmanına danışın.
+
+## 🛡️ Genel Bakış (Overview)
+Legal birimi, IgniteOS ekosisteminin zırhıdır. Hukuki risklerin minimize edilmesi, fikri mülkiyetin (IP) korunması ve KVKK gibi regülasyonlara tam uyum bu birimin sorumluluğundadır.
 
 ---
-[⬅️ Geri Dön](../README.md)
+
+## 📜 Temel Protokoller
+
+### 1. SAFE (Simple Agreement for Future Equity) - TR Versiyon
+- Girişimlerin hızlı yatırım alması için tasarlanmış, Türk Ticaret Kanunu (TTK) ile uyumlu hale getirilmiş güvenli yatırım şablonu.
+
+### 2. KVKK & Data Protection
+- **Veri Envanteri:** Saklanan verilerin sınıflandırılması.
+- **Aydınlatma Metinleri:** Kullanıcı ve çalışan hakları rehberi.
+- **Veri İmhası:** Standart silme ve anonimleştirme prosedürleri.
+
+### 3. Fikri Mülkiyet (IP) Koruma
+- **Marka Tescili:** global ve yerel tescil süreçleri.
+- **Kod Sahipliği:** Katkıda bulunanların telif hakları ve açık kaynak lisanslama mantığı.
+
+---
+
+## 🏛️ Yönetişim Yapısı (Governance)
+
+- **Danışma Kurulu (Advisory Board):** Stratejik kararlarda rehberlik eden kurul.
+- **Şeffaflık Protokolü:** Kararların nasıl alındığı ve dökümante edildiğine dair standartlar.
+
+---
+
+> [!CAUTION]
+> Bu dökümanlar eğitim amaçlıdır. Kritik kararlardan önce profesyonel bir hukuk danışmanına başvurulmalıdır.
+
+---
+
+<div align="center">
+
+[⬅️ Ana Menüye Dön](../README.md)
+
+</div>
