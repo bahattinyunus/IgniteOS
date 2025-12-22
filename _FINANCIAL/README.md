@@ -1,11 +1,15 @@
-<div align="center">
-
 # 💰 Financial Intelligence Unit (_FINANCIAL)
 ### *Capital Management, SAFE Models & Financial Forecasting*
 
----
+```mermaid
+graph TD
+    MONEY[CAPITAL] --> FLOW{Flow Control}
+    FLOW --> INVEST[Investment]
+    FLOW --> BURN[Burn Rate]
+    style MONEY fill:#32CD32,stroke:#fff,stroke-width:2px,color:#fff
+```
 
-</div>
+---
 
 ## 📊 Genel Bakış (Overview)
 Financial Intelligence birimi, IgniteOS ekosistemindeki nakit akışını, yatırımları ve finansal sürdürülebilirliği yönetir. Bu birim, "Billion-Dollar Solo Entrepreneur" hedefinin ekonomik temelidir.

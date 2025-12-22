@@ -24,21 +24,20 @@ Strategy birimi, IgniteOS'un "beyin" kısmıdır. Şirketin uzun vadeli vizyonun
 - **Kritik Eşikler:** Operasyonun bir üst seviyeye geçmek için aşması gereken metrikler.
 - **Küresel Yayılım:** Yerel başarıyı küresel bir dominansa çevirme stratejileri.
 
+### 3. Siyah Kuğu (Black Swan) Protokolleri
+Beklenmedik ama yıkıcı etkileri olan olaylara karşı dinamik tepki mekanizmaları.
+- **Pazar Çöküşü Senaryosu:** Nakit akışının %90 kesilmesi durumunda "Hiber-Mod" aktivasyonu.
+- **Teknolojik Kırılma:** Mevcut ana teknolojinin (örn: AI) aniden geçersiz kalması durumunda Pivot hızlandırıcısı.
+- **Yasal Engel:** Operasyonun yürütüldüğü ülkede radikal yasal değişikliklere karşı "Yargı Yetkisi (Jurisdiction) Transferi".
+
 ---
 
-## 🗺️ Stratejik Yol Haritası (Strategic Roadmap)
+## 🛰️ Asimetrik Kaldıraç (Asymmetric Leverage)
 
-```mermaid
-graph LR
-    A[Giriş] --> B[Pazar Dominansı]
-    B --> C[Teknolojik Üstünlük]
-    C --> D[Küresel Standart]
-    
-    style A fill:#1a1a1a,stroke:#007ACC,stroke-width:2px,color:#fff
-    style B fill:#1a1a1a,stroke:#007ACC,stroke-width:2px,color:#fff
-    style C fill:#1a1a1a,stroke:#007ACC,stroke-width:2px,color:#fff
-    style D fill:#1a1a1a,stroke:#007ACC,stroke-width:2px,color:#fff
-```
+Stratejimizin özü, az girdiyle devasa sonuçlar almaktır:
+- **Kod Kaldıracı:** Bir kez yazılan bir fonksiyonun milyonlara hizmet etmesi.
+- **Medya Kaldıracı:** Bir içeriğin (Tweet, Video, Blog) binlerce saatlik satışı otomatize etmesi.
+- **Yapay Zeka Kaldıracı:** Bir solo girişimcinin 50 kişilik ekipten daha hızlı karar alabilmesi.
 
 ---
 
